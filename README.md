@@ -13,3 +13,5 @@ This test project contains basic Express web server
 ## Connecting to the server
 
 In the web browser connect to the http://127.0.0.1:3000
+
+_P.S.: Goog luck!_
